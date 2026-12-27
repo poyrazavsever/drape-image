@@ -249,4 +249,4 @@ type ReactiveImageProps = BaseProps & (VariantProps | {
 
 declare function ReactiveImage(props: ReactiveImageProps): react_jsx_runtime.JSX.Element;
 
-export { type BaseProps, type ClickExpandProps, type DepthFocusProps, type HoverSwitchProps, type KenBurnsSequenceFrame, type KenBurnsSequenceProps, type PanRevealProps, type PolaroidStackItem, type PolaroidStackProps, ReactiveImage, type ReactiveImageProps, type ScrollReactiveProps, type SplitLayerItem, type SplitLayersProps, type TiltOnHoverProps, type VariantName, type VariantProps, type ZoomOnHoverProps };
+export { type BaseProps, type ClickExpandProps, type DepthFocusProps, ReactiveImage as DrapeImage, type ReactiveImageProps as DrapeImageProps, type HoverSwitchProps, type KenBurnsSequenceFrame, type KenBurnsSequenceProps, type PanRevealProps, type PolaroidStackItem, type PolaroidStackProps, ReactiveImage, type ReactiveImageProps, type ScrollReactiveProps, type SplitLayerItem, type SplitLayersProps, type TiltOnHoverProps, type VariantName, type VariantProps, type ZoomOnHoverProps };

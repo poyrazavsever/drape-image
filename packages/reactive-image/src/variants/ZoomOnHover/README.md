@@ -18,9 +18,9 @@ Advanced zoom-on-hover component with multiple animation types and extensive cus
 ### Basic Usage
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/image.jpg"
   alt="Image description"
@@ -32,7 +32,7 @@ import { ReactiveImage } from "reactive-image";
 
 ```tsx
 // Simple scale (default)
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   animation="scale"
   zoomScale={1.3}
@@ -41,7 +41,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Scale with rotation
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   animation="scaleRotate"
   zoomScale={1.2}
@@ -51,7 +51,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Scale with blur effect
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   animation="scaleBlur"
   zoomScale={1.15}
@@ -61,7 +61,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Elastic bounce effect
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   animation="elastic"
   zoomScale={1.25}
@@ -75,7 +75,7 @@ import { ReactiveImage } from "reactive-image";
 
 ```tsx
 // Center origin (default)
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   origin="center"
   zoomScale={1.2}
@@ -84,7 +84,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Corner origins
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   origin="top-left"
   zoomScale={1.3}
@@ -93,7 +93,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Cursor following zoom
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   origin="cursor"
   followCursor={true}
@@ -106,7 +106,7 @@ import { ReactiveImage } from "reactive-image";
 ### Custom Timing
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   animation="bounce"
   timing={{
@@ -123,7 +123,7 @@ import { ReactiveImage } from "reactive-image";
 ### Advanced Effects
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   animation="scaleFade"
   zoomScale={1.3}
@@ -133,7 +133,7 @@ import { ReactiveImage } from "reactive-image";
   alt="Scale with fade"
 />
 
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   animation="perspective"
   zoomScale={1.2}
@@ -146,7 +146,7 @@ import { ReactiveImage } from "reactive-image";
 ### Touch Device Support
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   enableTouch={true} // Enable touch support for mobile
   animation="pulse"
@@ -159,7 +159,7 @@ import { ReactiveImage } from "reactive-image";
 ### Event Callbacks
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   onZoomStart={() => console.log("Zoom started")}
   onZoomEnd={() => console.log("Zoom finished")}
@@ -172,7 +172,7 @@ import { ReactiveImage } from "reactive-image";
 ### Advanced Styling
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   className="my-zoom-container"
   imgClassName="rounded-lg shadow-lg"

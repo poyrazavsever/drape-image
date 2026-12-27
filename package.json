@@ -1,12 +1,12 @@
 {
-  "name": "reactive-image",
+  "name": "drape-image-docs",
   "version": "1.0.1",
   "private": true,
   "scripts": {
     "dev": "velite dev & cross-env NEXT_DISABLE_TURBOPACK=1 next dev",
-    "dev:full": "concurrently \"npm run -w reactive-image dev\" \"npm run dev\"",
+    "dev:full": "concurrently \"npm run -w drape-image dev\" \"npm run dev\"",
     "build": "velite build && next build",
-    "build:package": "npm run -w reactive-image build",
+    "build:package": "npm run -w drape-image build",
     "start": "next start",
     "lint": "eslint"
   },
@@ -44,14 +44,14 @@
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/poyrazavsever/reactive-image.git"
+    "url": "git+https://github.com/poyrazavsever/drape-image.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/poyrazavsever/reactive-image/issues"
+    "url": "https://github.com/poyrazavsever/drape-image/issues"
   },
-  "homepage": "https://github.com/poyrazavsever/reactive-image#readme"
+  "homepage": "https://image.drapeui.com"
 }
