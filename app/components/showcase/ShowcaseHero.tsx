@@ -1,5 +1,6 @@
 "use client";
 
+import { ArticleHeader } from "@/web/shell";
 import { getDictionary } from "@/app/lib/i18n";
 import { ClickExpand } from "../../../packages/reactive-image/src/variants/ClickExpand";
 import { HoverSwitch } from "../../../packages/reactive-image/src/variants/HoverSwitch";
@@ -63,22 +64,9 @@ const kenBurnsTimelines = {
 
 export function ShowcaseHero({ locale, dict }: ShowcaseHeroProps) {
   return (
-    <section className="py-12 bg-white">
-      <div className="container max-w-6xl mx-auto px-6 sm:px-0">
-        {/* Header */}
-        <div className="text-left mb-12">
-          <h2 className="text-4xl font-bold text-neutral-900 mb-4">
-            {locale === "tr"
-              ? "Tüm Animasyon Varyantları"
-              : "All Animation Variants"}
-          </h2>
-          <p className="text-lg text-neutral-600 max-w-2xl">
-            {locale === "tr"
-              ? "Reactive Image kütüphanesinin sunduğu tüm etkileşimli animasyon türlerini keşfedin. Her varyant farklı kullanım senaryoları için optimize edilmiştir."
-              : "Explore all interactive animation types offered by the Reactive Image library. Each variant is optimized for different use cases."}
-          </p>
-        </div>
-
+    <section className="image-doc-example">
+      <div>
+        <ArticleHeader title={locale==="tr"?"Galeri":"Gallery"} description={locale==="tr"?"On görsel etkileşimini de dene.":"Try all ten image interactions."}/>
         {/* ClickExpand Section */}
         <div className="mb-20">
           <h3 className="text-xl text-neutral-400 mb-8 flex items-center gap-3">

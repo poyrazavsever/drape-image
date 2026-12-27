@@ -78,9 +78,7 @@ export function DocsLayout({ children, params }: DocsLayoutProps) {
               {docs.length === 0 && (
                 <>
                   <a
-                    href={`/${params.locale}/docs/${
-                      params.locale === "tr" ? "baslangic" : "getting-started"
-                    }`}
+                    href={`/${params.locale}/docs/getting-started`}
                     className="block px-3 py-2 rounded-lg text-sm text-neutral-700 hover:bg-neutral-100 hover:text-neutral-900 transition-colors"
                   >
                     {params.locale === "tr" ? "Başlangıç" : "Getting Started"}

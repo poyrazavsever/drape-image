@@ -1,5 +1,6 @@
 "use client";
 
+import { Syntax } from "@/web/syntax";
 import { useState } from "react";
 import { Icon } from "@iconify/react";
 
@@ -24,84 +25,6 @@ export function CodeBlock({
     } catch (err) {
       console.error("Failed to copy:", err);
     }
-  };
-
-  // Simple syntax highlighting for common languages
-  const highlightCode = (code: string) => {
-    if (!language || language === "text") return code;
-
-    let highlighted = code;
-
-    // TypeScript/JavaScript keywords
-    if (
-      language.includes("typescript") ||
-      language.includes("javascript") ||
-      language.includes("tsx") ||
-      language.includes("jsx")
-    ) {
-      highlighted = highlighted
-        .replace(
-          /\b(import|export|from|const|let|var|function|return|if|else|for|while|class|interface|type|extends|implements)\b/g,
-          '<span class="text-blue-400">$1</span>'
-        )
-        .replace(
-          /\b(true|false|null|undefined)\b/g,
-          '<span class="text-orange-400">$1</span>'
-        )
-        .replace(/"([^"]*)"/g, '<span class="text-green-400">"$1"</span>')
-        .replace(/'([^']*)'/g, "<span class=\"text-green-400\">'$1'</span>")
-        .replace(/`([^`]*)`/g, '<span class="text-green-400">`$1`</span>')
-        .replace(/\/\/.*$/gm, '<span class="text-gray-500">$&</span>')
-        .replace(/\/\*[\s\S]*?\*\//g, '<span class="text-gray-500">$&</span>');
-    }
-
-    // CSS
-    if (language.includes("css")) {
-      highlighted = highlighted
-        .replace(
-          /([.#]?[a-zA-Z-]+)\s*\{/g,
-          '<span class="text-blue-400">$1</span> {'
-        )
-        .replace(/([a-zA-Z-]+):/g, '<span class="text-orange-400">$1</span>:')
-        .replace(/"([^"]*)"/g, '<span class="text-green-400">"$1"</span>')
-        .replace(/'([^']*)'/g, "<span class=\"text-green-400\">'$1'</span>");
-    }
-
-    // HTML
-    if (language.includes("html")) {
-      highlighted = highlighted
-        .replace(
-          /&lt;(\/?[a-zA-Z][^&gt;]*)&gt;/g,
-          '<span class="text-blue-400">&lt;$1&gt;</span>'
-        )
-        .replace(/([a-zA-Z-]+)=/g, '<span class="text-orange-400">$1</span>=')
-        .replace(/"([^"]*)"/g, '<span class="text-green-400">"$1"</span>');
-    }
-
-    // JSON
-    if (language.includes("json")) {
-      highlighted = highlighted
-        .replace(/"([^"]+)":/g, '<span class="text-blue-400">"$1"</span>:')
-        .replace(/:\s*"([^"]*)"/g, ': <span class="text-green-400">"$1"</span>')
-        .replace(
-          /:\s*(true|false|null)/g,
-          ': <span class="text-orange-400">$1</span>'
-        )
-        .replace(/:\s*(\d+)/g, ': <span class="text-yellow-400">$1</span>');
-    }
-
-    // Bash/Shell
-    if (language.includes("bash") || language.includes("shell")) {
-      highlighted = highlighted
-        .replace(
-          /^(npm|yarn|pnpm|git)\b/gm,
-          '<span class="text-blue-400">$1</span>'
-        )
-        .replace(/--?[a-zA-Z-]+/g, '<span class="text-orange-400">$&</span>')
-        .replace(/#.*$/gm, '<span class="text-gray-500">$&</span>');
-    }
-
-    return highlighted;
   };
 
   return (
@@ -135,11 +58,9 @@ export function CodeBlock({
       <pre
         style={{ margin: 0, borderTopLeftRadius: 0, borderTopRightRadius: 0 }}
       >
-        <code
-          dangerouslySetInnerHTML={{
-            __html: highlightCode(children),
-          }}
-        />
+        <code>
+          <Syntax code={children} lang={language} dark />
+        </code>
       </pre>
     </div>
   );

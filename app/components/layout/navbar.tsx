@@ -23,23 +23,13 @@ const Navbar = ({ locale, dict }: NavbarProps) => {
           href={`/${locale}`}
           className="flex items-center gap-2 hover:opacity-80 transition-opacity"
         >
-          <img
-            src="/logo/logo.png"
-            alt="Logo for navigation bar"
-            className="w-8 h-8"
-            onError={(e) => {
-              e.currentTarget.style.display = "none";
-            }}
-          />
-          <span className="text-lg font-semibold">Reactive Image</span>
+          <img src="/brand/logo.svg" alt="Drape Image" width="176" height="31" className="family-logo"/>
         </Link>
 
         {/* Desktop Navigation */}
         <div className="hidden lg:flex items-center gap-6">
           <Link
-            href={`/${locale}/docs/${
-              locale === "tr" ? "baslangic" : "getting-started"
-            }`}
+            href={`/${locale}/docs/getting-started`}
             className="text-neutral-700 hover:text-orange-500 transition-colors"
           >
             {dict.navbar.docs}
@@ -70,7 +60,7 @@ const Navbar = ({ locale, dict }: NavbarProps) => {
               {dict.navbar.buyMeCoffee}
             </Button>
             <Button
-              href="https://github.com/poyrazavsever/reactive-image"
+              href="https://github.com/poyrazavsever/drape-image"
               external
               variant="primary"
               size="sm"
@@ -108,9 +98,7 @@ const Navbar = ({ locale, dict }: NavbarProps) => {
             {/* Mobile Navigation Links */}
             <div className="space-y-4">
               <Link
-                href={`/${locale}/docs/${
-                  locale === "tr" ? "baslangic" : "getting-started"
-                }`}
+                href={`/${locale}/docs/getting-started`}
                 className="block text-neutral-700 hover:text-orange-500 transition-colors py-2"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
@@ -150,7 +138,7 @@ const Navbar = ({ locale, dict }: NavbarProps) => {
                 {dict.navbar.buyMeCoffee}
               </Button>
               <Button
-                href="https://github.com/poyrazavsever/reactive-image"
+                href="https://github.com/poyrazavsever/drape-image"
                 external
                 variant="primary"
                 size="md"

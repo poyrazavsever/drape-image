@@ -7,25 +7,11 @@ import { TiltOnHover } from "../../../packages/reactive-image/src/variants/TiltO
 import { ZoomOnHover } from "../../../packages/reactive-image/src/variants/ZoomOnHover";
 import { CodeBlock } from "./CodeBlock";
 
-// Create a wrapper component for ReactiveImage
-const ReactiveImage = ({ variant, ...props }: any) => {
-  switch (variant) {
-    case "clickExpand":
-      return <ClickExpand {...props} />;
-    case "hoverSwitch":
-      return <HoverSwitch {...props} />;
-    case "tiltOnHover":
-      return <TiltOnHover {...props} />;
-    case "zoomOnHover":
-      return <ZoomOnHover {...props} />;
-    default:
-      return <ZoomOnHover {...props} />;
-  }
-};
+import { DrapeImage } from "../../../packages/reactive-image/src";
 
 export const mdxComponents = {
   // Custom components for MDX
-  ReactiveImage,
+  DrapeImage,
   ClickExpand,
   HoverSwitch,
   TiltOnHover,

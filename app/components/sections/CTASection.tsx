@@ -68,7 +68,7 @@ export function CTASection({ locale, dict }: CTASectionProps) {
               {dict.cta.github.description}
             </p>
             <Button
-              href="https://github.com/poyrazavsever/reactive-image"
+              href="https://github.com/poyrazavsever/drape-image"
               external
               variant="secondary"
               size="md"
@@ -96,7 +96,7 @@ export function CTASection({ locale, dict }: CTASectionProps) {
               {dict.cta.reportIssueDescription}
             </p>
             <Button
-              href="https://github.com/poyrazavsever/reactive-image/issues/new"
+              href="https://github.com/poyrazavsever/drape-image/issues/new"
               external
               variant="primary"
               size="md"
@@ -125,13 +125,13 @@ export function CTASection({ locale, dict }: CTASectionProps) {
             </p>
             <Button
               href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(
-                `Check out Reactive Image - Beautiful React image components! 🎨✨ ${
+                `Check out Drape Image - Beautiful React image components! 🎨✨ ${
                   locale === "tr"
                     ? "React için güzel görsel bileşenleri"
                     : "Beautiful image components for React"
                 }`
               )}&url=${encodeURIComponent(
-                "https://github.com/poyrazavsever/reactive-image"
+                "https://github.com/poyrazavsever/drape-image"
               )}`}
               external
               variant="primary"

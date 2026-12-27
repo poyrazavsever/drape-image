@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poyrazavsever/drape-image/drape-branding/packages/reactive-image/brand/logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/poyrazavsever/drape-image/drape-branding/packages/reactive-image/brand/logo.svg" width="414" alt="Drape Image">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poyrazavsever/drape-image/master/packages/reactive-image/brand/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/poyrazavsever/drape-image/master/packages/reactive-image/brand/logo.svg" width="414" alt="Drape Image">
   </picture>
 </p>
 
@@ -9,9 +9,7 @@
 
 Interactive React images with ten variants for hover, zoom, tilt, lightboxes, scroll effects and layered motion.
 
-[Documentation](https://image.drapeui.com) · [Source](https://github.com/poyrazavsever/drape-image/tree/drape-branding) · [Report an issue](https://github.com/poyrazavsever/drape-image/issues)
-
-> The Drape package name is pending publication. The install command below targets the upcoming release. To try it today, build this branch locally.
+[Documentation](https://image.drapeui.com) · [Source](https://github.com/poyrazavsever/drape-image) · [Report an issue](https://github.com/poyrazavsever/drape-image/issues)
 
 ## Installation
 
@@ -91,7 +89,7 @@ Change the package path to `drape-image`. The new names are `DrapeImage` and `Dr
 ## Build locally
 
 ```sh
-git clone --branch drape-branding https://github.com/poyrazavsever/drape-image.git
+git clone https://github.com/poyrazavsever/drape-image.git
 cd drape-image
 npm ci
 npm run build:package
@@ -103,7 +101,7 @@ Install the generated `.tgz` in a test project with `npm install /path/to/packag
 
 ## Drape packages
 
-[Drape UI](https://github.com/poyrazavsever/drape-ui/tree/drape-branding) · [Drape Switcher](https://github.com/poyrazavsever/drape-switcher/tree/drape-branding) · [Drape Image](https://github.com/poyrazavsever/drape-image/tree/drape-branding)
+[Drape UI](https://github.com/poyrazavsever/drape-ui) · [Drape Switcher](https://github.com/poyrazavsever/drape-switcher) · [Drape Image](https://github.com/poyrazavsever/drape-image)
 
 ## License
 

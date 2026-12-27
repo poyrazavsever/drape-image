@@ -1,22 +1,19 @@
-// Layout for locale-specific pages
-
-import Navbar from "../components/layout/navbar";
-import Footer from "../components/layout/footer";
-import { getDictionary } from "../lib/i18n";
-
-type Props = {
+import { docs } from "@/.velite";
+import { Site } from "./site";
+export default async function LocaleLayout({
+  children,
+  params,
+}: {
   children: React.ReactNode;
   params: Promise<{ locale: string }>;
-};
-
-export default async function LocaleLayout({ children, params }: Props) {
+}) {
   const { locale } = await params;
-  const dict = await getDictionary(locale as any);
+  const variants = docs
+    .filter((d) => d.locale === locale && d.slug !== "getting-started")
+    .map((d) => ({ title: d.title, href: "/" + locale + "/docs/" + d.slug }));
   return (
-    <div className="flex flex-col min-h-screen">
-      <Navbar locale={locale} dict={dict} />
-      <div className="grow">{children}</div>
-      <Footer />
-    </div>
+    <Site locale={locale} variants={variants}>
+      {children}
+    </Site>
   );
 }

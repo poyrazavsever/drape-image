@@ -1,5 +1,8 @@
 "use client";
 
+import { Syntax } from "@/web/syntax";
+import { ImageExample } from "../ImageExample";
+import { ArticleHeader } from "@/web/shell";
 import { useState } from "react";
 import { Icon } from "@iconify/react";
 import { getDictionary } from "@/app/lib/i18n";
@@ -14,12 +17,7 @@ type InteractivePlaygroundProps = {
   dict: Awaited<ReturnType<typeof getDictionary>>;
 };
 
-const sampleImages = [
-  "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop&crop=center",
-  "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&h=400&fit=crop&crop=center",
-  "https://images.unsplash.com/photo-1519904981063-b0cf448d479e?w=600&h=400&fit=crop&crop=center",
-  "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&h=400&fit=crop&crop=center",
-];
+const sampleImages = ["/img/c.jpg", "/img/a.jpg", "/img/b.jpg", "/img/d.jpg"];
 
 export function InteractivePlayground({
   locale,
@@ -95,14 +93,12 @@ export function InteractivePlayground({
               style={{ width: "100%", height: "100%" }}
               className="block w-full h-full rounded-lg sm:rounded-xl overflow-hidden"
               imgClassName="w-full h-full object-cover"
-              animation={settings.panAnimation as "slide" | "mask" | "spotlight"}
+              animation={
+                settings.panAnimation as "slide" | "mask" | "spotlight"
+              }
               direction={
                 settings.panDirection as
-                  | "left"
-                  | "right"
-                  | "up"
-                  | "down"
-                  | "diagonal"
+                  "left" | "right" | "up" | "down" | "diagonal"
               }
               panAmount={settings.panAmount}
               maskShape={
@@ -187,27 +183,27 @@ export function InteractivePlayground({
         break;
     }
 
-    return `<${componentName}${props}
+    return `import { DrapeImage } from "drape-image";
+
+<DrapeImage variant="${componentName[0].toLowerCase() + componentName.slice(1)}"${props}
 />`;
   };
 
   return (
-    <section
-      id="playground"
-      className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-0 bg-white"
-    >
-      <div className="container max-w-6xl mx-auto">
-        {/* Section Header */}
-        <div className="text-center mb-12 sm:mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-neutral-900 mb-4 sm:mb-6">
-            Interactive Playground
-          </h2>
-          <p className="text-lg sm:text-xl text-neutral-600 max-w-3xl mx-auto leading-relaxed px-4 sm:px-0">
-            Experiment with different components, settings, and images in
-            real-time to see how they work.
-          </p>
-        </div>
-
+    <section className="image-doc-example">
+      <div>
+        <ArticleHeader
+          title={locale === "tr" ? "Deneme alanı" : "Playground"}
+          description={
+            locale === "tr"
+              ? "Ayarları değiştir ve etkileşimleri önizle."
+              : "Change the settings and preview each interaction."
+          }
+        />
+        <ImageExample locale={locale} />
+        <h2 className="text-2xl font-bold mb-5">
+          {locale === "tr" ? "İnce ayarlar" : "Adjust the settings"}
+        </h2>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
           {/* Settings Panel */}
           <div className="lg:col-span-1 order-2 lg:order-1 space-y-4 sm:space-y-6">
@@ -577,7 +573,9 @@ export function InteractivePlayground({
               </div>
               <div className="p-3 sm:p-4 lg:p-6">
                 <pre className="text-xs sm:text-sm text-white overflow-x-auto">
-                  <code>{generateCode()}</code>
+                  <code>
+                    <Syntax code={generateCode()} dark />
+                  </code>
                 </pre>
               </div>
             </div>

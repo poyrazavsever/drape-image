@@ -1,13 +1,7 @@
-import { DocsLayout } from "./DocsLayout";
-
-export default async function Layout({
+export default function DocsLayout({
   children,
-  params,
 }: {
   children: React.ReactNode;
-  params: Promise<{ locale: string }>;
 }) {
-  const { locale } = await params;
-
-  return <DocsLayout params={{ locale }}>{children}</DocsLayout>;
+  return children;
 }

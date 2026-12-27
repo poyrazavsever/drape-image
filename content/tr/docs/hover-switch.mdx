@@ -23,11 +23,11 @@ HoverSwitch varyantı, fare üzeri geçişte iki farklı görsel arasında pür�
 ## Hızlı Başlangıç
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 export default function ÜrünVitrini() {
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="hoverSwitch"
       src="/ürün-ön.jpg"
       hoverSrc="/ürün-arka.jpg"
@@ -47,7 +47,7 @@ export default function ÜrünVitrini() {
 
 ```tsx
 // Yatay kaydırma (özelleştirilebilir yön)
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/önce.jpg"
   hoverSrc="/sonra.jpg"
@@ -57,7 +57,7 @@ export default function ÜrünVitrini() {
 />
 
 // Dikey yukarı kaydırma
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/orijinal.jpg"
   hoverSrc="/geliştirilmiş.jpg"
@@ -66,7 +66,7 @@ export default function ÜrünVitrini() {
 />
 
 // Dikey aşağı kaydırma
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/başlangıç.jpg"
   hoverSrc="/son.jpg"
@@ -81,7 +81,7 @@ export default function ÜrünVitrini() {
 
 ```tsx
 // Basit çapraz geçiş (varsayılan)
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/renk-mavi.jpg"
   hoverSrc="/renk-kırmızı.jpg"
@@ -90,7 +90,7 @@ export default function ÜrünVitrini() {
 />
 
 // Yakınlaştırma ile geçiş efekti
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/genel-bakış.jpg"
   hoverSrc="/detay.jpg"
@@ -105,7 +105,7 @@ Sanatsal ve premium deneyimler için göz alıcı animasyonlar.
 
 ```tsx
 // Bulanık'tan netlik geçişi
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/bulanık-arkaplan.jpg"
   hoverSrc="/keskin-odak.jpg"
@@ -114,7 +114,7 @@ Sanatsal ve premium deneyimler için göz alıcı animasyonlar.
 />
 
 // 3D çevirme efekti
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/ön-kart.jpg"
   hoverSrc="/arka-kart.jpg"
@@ -123,7 +123,7 @@ Sanatsal ve premium deneyimler için göz alıcı animasyonlar.
 />
 
 // Birleşik ölçek ve döndürme
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/statik-logo.jpg"
   hoverSrc="/animasyon-logo.jpg"
@@ -138,7 +138,7 @@ Hassas zamanlama kontrolleri ile animasyon davranışını ince ayarlayın.
 
 ```tsx
 // Hızlı çıtırtılı etkileşim
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/hızlı1.jpg"
   hoverSrc="/hızlı2.jpg"
@@ -152,7 +152,7 @@ Hassas zamanlama kontrolleri ile animasyon davranışını ince ayarlayın.
 />
 
 // Pürüzsüz profesyonel geçiş
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/pürüzsüz1.jpg"
   hoverSrc="/pürüzsüz2.jpg"
@@ -166,7 +166,7 @@ Hassas zamanlama kontrolleri ile animasyon davranışını ince ayarlayın.
 />
 
 // Sanatsal yavaş açılım
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/sanatsal1.jpg"
   hoverSrc="/sanatsal2.jpg"
@@ -187,7 +187,7 @@ Sezgisel etkileşimler için kaydırma animasyonlarının yönünü kontrol edin
 ```tsx
 // Yatay kaydırmalar
 <div className="grid grid-cols-2 gap-4">
-  <ReactiveImage
+  <DrapeImage
     variant="hoverSwitch"
     src="/kaydırma-temel.jpg"
     hoverSrc="/kaydırma-açılım.jpg"
@@ -196,7 +196,7 @@ Sezgisel etkileşimler için kaydırma animasyonlarının yönünü kontrol edin
     slideDirection="left"
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="hoverSwitch"
     src="/kaydırma-temel.jpg"
     hoverSrc="/kaydırma-açılım.jpg"
@@ -208,7 +208,7 @@ Sezgisel etkileşimler için kaydırma animasyonlarının yönünü kontrol edin
 
 // Dikey kaydırmalar
 <div className="grid grid-cols-2 gap-4">
-  <ReactiveImage
+  <DrapeImage
     variant="hoverSwitch"
     src="/kaydırma-temel.jpg"
     hoverSrc="/kaydırma-açılım.jpg"
@@ -217,7 +217,7 @@ Sezgisel etkileşimler için kaydırma animasyonlarının yönünü kontrol edin
     slideDirection="up"
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="hoverSwitch"
     src="/kaydırma-temel.jpg"
     hoverSrc="/kaydırma-açılım.jpg"
@@ -234,7 +234,7 @@ Daha iyi kullanıcı deneyimi için yükleme ve etkileşim performansını optim
 
 ```tsx
 // Anında etkileşim için fare üzeri görselini ön yükle
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/ana-görsel.jpg"
   hoverSrc="/ana-detay.jpg"
@@ -245,7 +245,7 @@ Daha iyi kullanıcı deneyimi için yükleme ve etkileşim performansını optim
 />
 
 // Kritik görseller için istekli yükleme
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/kritik-görsel.jpg"
   hoverSrc="/kritik-fare-üzeri.jpg"
@@ -256,7 +256,7 @@ Daha iyi kullanıcı deneyimi için yükleme ve etkileşim performansını optim
 />
 
 // Tembel optimizasyon ile arkaplan görselleri
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/arkaplan1.jpg"
   hoverSrc="/arkaplan2.jpg"
@@ -273,7 +273,7 @@ Dokunmatik cihazlarda dokunma etkileşimleri ile fare üzeri efektlerini etkinle
 
 ```tsx
 // Mobil dostu ürün galerisi
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/ürün-varsayılan.jpg"
   hoverSrc="/ürün-aktif.jpg"
@@ -287,7 +287,7 @@ Dokunmatik cihazlarda dokunma etkileşimleri ile fare üzeri efektlerini etkinle
 />
 
 // Yalnızca masaüstü fare üzeri efekti
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/masaüstü-görsel.jpg"
   hoverSrc="/masaüstü-fare-üzeri.jpg"
@@ -318,7 +318,7 @@ export default function TakipEdilen_Fare_Üzeri_Görsel() {
   };
 
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="hoverSwitch"
       src="/takip-edilen-görsel.jpg"
       hoverSrc="/takip-edilen-fare-üzeri.jpg"
@@ -338,7 +338,7 @@ Karmaşık tasarımlar ve durum tabanlı stilleme için CSS sınıfları ile bir
 
 ```tsx
 // Fare üzeri durumuna dayalı dinamik stilleme
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/stilli-görsel.jpg"
   hoverSrc="/stilli-fare-üzeri.jpg"
@@ -356,7 +356,7 @@ Karmaşık tasarımlar ve durum tabanlı stilleme için CSS sınıfları ile bir
 // Tutarlı stilleme ile karmaşık ızgara düzeni
 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
   {portföyÖğeleri.map((öğe, index) => (
-    <ReactiveImage
+    <DrapeImage
       key={index}
       variant="hoverSwitch"
       src={öğe.küçükResim}
@@ -397,7 +397,7 @@ export default function ÜrünIzgara() {
     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
       {ürünGörselleri.map((ürün, index) => (
         <div key={index} className="bg-white rounded-lg p-4 shadow-md">
-          <ReactiveImage
+          <DrapeImage
             variant="hoverSwitch"
             src={ürün.ana}
             hoverSrc={ürün.fareÜzeri}
@@ -449,7 +449,7 @@ export default function PortföyVitrini() {
           className="flex flex-col lg:flex-row items-center gap-8"
         >
           <div className="lg:w-1/2">
-            <ReactiveImage
+            <DrapeImage
               variant="hoverSwitch"
               src={proje.önce}
               hoverSrc={proje.sonra}
@@ -512,7 +512,7 @@ export default function KarşılaştırmaAracı() {
         </div>
       </div>
 
-      <ReactiveImage
+      <DrapeImage
         variant="hoverSwitch"
         src={filtreGörselleri.orijinal}
         hoverSrc={

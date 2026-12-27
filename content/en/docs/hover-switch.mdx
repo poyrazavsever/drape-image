@@ -23,11 +23,11 @@ The HoverSwitch variant creates engaging hover interactions by smoothly transiti
 ## Quick Start
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 export default function ProductShowcase() {
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="hoverSwitch"
       src="/product-front.jpg"
       hoverSrc="/product-back.jpg"
@@ -47,7 +47,7 @@ Perfect for before/after comparisons and directional reveals.
 
 ```tsx
 // Horizontal slide (customizable direction)
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/before.jpg"
   hoverSrc="/after.jpg"
@@ -57,7 +57,7 @@ Perfect for before/after comparisons and directional reveals.
 />
 
 // Vertical slide up
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/original.jpg"
   hoverSrc="/enhanced.jpg"
@@ -66,7 +66,7 @@ Perfect for before/after comparisons and directional reveals.
 />
 
 // Vertical slide down
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/initial.jpg"
   hoverSrc="/final.jpg"
@@ -81,7 +81,7 @@ Smooth transitions ideal for product variations and subtle changes.
 
 ```tsx
 // Simple crossfade (default)
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/color-blue.jpg"
   hoverSrc="/color-red.jpg"
@@ -90,7 +90,7 @@ Smooth transitions ideal for product variations and subtle changes.
 />
 
 // Zoom with fade effect
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/overview.jpg"
   hoverSrc="/detail.jpg"
@@ -105,7 +105,7 @@ Eye-catching animations for artistic and premium experiences.
 
 ```tsx
 // Blur to focus transition
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/blurred-bg.jpg"
   hoverSrc="/sharp-focus.jpg"
@@ -114,7 +114,7 @@ Eye-catching animations for artistic and premium experiences.
 />
 
 // 3D flip effect
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/front-card.jpg"
   hoverSrc="/back-card.jpg"
@@ -123,7 +123,7 @@ Eye-catching animations for artistic and premium experiences.
 />
 
 // Combined scale and rotate
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/static-logo.jpg"
   hoverSrc="/animated-logo.jpg"
@@ -138,7 +138,7 @@ Fine-tune animation behavior with precise timing controls.
 
 ```tsx
 // Fast snappy interaction
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/quick1.jpg"
   hoverSrc="/quick2.jpg"
@@ -152,7 +152,7 @@ Fine-tune animation behavior with precise timing controls.
 />
 
 // Smooth professional transition
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/smooth1.jpg"
   hoverSrc="/smooth2.jpg"
@@ -166,7 +166,7 @@ Fine-tune animation behavior with precise timing controls.
 />
 
 // Artistic slow reveal
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/artistic1.jpg"
   hoverSrc="/artistic2.jpg"
@@ -187,7 +187,7 @@ Control the direction of slide animations for intuitive interactions.
 ```tsx
 // Horizontal slides
 <div className="grid grid-cols-2 gap-4">
-  <ReactiveImage
+  <DrapeImage
     variant="hoverSwitch"
     src="/slide-base.jpg"
     hoverSrc="/slide-reveal.jpg"
@@ -196,7 +196,7 @@ Control the direction of slide animations for intuitive interactions.
     slideDirection="left"
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="hoverSwitch"
     src="/slide-base.jpg"
     hoverSrc="/slide-reveal.jpg"
@@ -208,7 +208,7 @@ Control the direction of slide animations for intuitive interactions.
 
 // Vertical slides
 <div className="grid grid-cols-2 gap-4">
-  <ReactiveImage
+  <DrapeImage
     variant="hoverSwitch"
     src="/slide-base.jpg"
     hoverSrc="/slide-reveal.jpg"
@@ -217,7 +217,7 @@ Control the direction of slide animations for intuitive interactions.
     slideDirection="up"
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="hoverSwitch"
     src="/slide-base.jpg"
     hoverSrc="/slide-reveal.jpg"
@@ -234,7 +234,7 @@ Optimize loading and interaction performance for better user experience.
 
 ```tsx
 // Preload hover image for instant interaction
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/hero-image.jpg"
   hoverSrc="/hero-detail.jpg"
@@ -245,7 +245,7 @@ Optimize loading and interaction performance for better user experience.
 />
 
 // Critical images with eager loading
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/critical-image.jpg"
   hoverSrc="/critical-hover.jpg"
@@ -256,7 +256,7 @@ Optimize loading and interaction performance for better user experience.
 />
 
 // Background images with lazy optimization
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/background1.jpg"
   hoverSrc="/background2.jpg"
@@ -273,7 +273,7 @@ Enable hover effects on touch devices with tap interactions.
 
 ```tsx
 // Mobile-friendly product gallery
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/product-default.jpg"
   hoverSrc="/product-active.jpg"
@@ -287,7 +287,7 @@ Enable hover effects on touch devices with tap interactions.
 />
 
 // Desktop-only hover effect
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/desktop-image.jpg"
   hoverSrc="/desktop-hover.jpg"
@@ -318,7 +318,7 @@ export default function TrackedHoverImage() {
   };
 
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="hoverSwitch"
       src="/tracked-image.jpg"
       hoverSrc="/tracked-hover.jpg"
@@ -338,7 +338,7 @@ Combine with CSS classes for complex designs and state-based styling.
 
 ```tsx
 // Dynamic styling based on hover state
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/styled-image.jpg"
   hoverSrc="/styled-hover.jpg"
@@ -356,7 +356,7 @@ Combine with CSS classes for complex designs and state-based styling.
 // Complex grid layout with consistent styling
 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
   {portfolioItems.map((item, index) => (
-    <ReactiveImage
+    <DrapeImage
       key={index}
       variant="hoverSwitch"
       src={item.thumbnail}
@@ -388,7 +388,7 @@ export default function ProductGrid() {
     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
       {productImages.map((product, index) => (
         <div key={index} className="bg-white rounded-lg p-4 shadow-md">
-          <ReactiveImage
+          <DrapeImage
             variant="hoverSwitch"
             src={product.main}
             hoverSrc={product.hover}
@@ -438,7 +438,7 @@ export default function PortfolioShowcase() {
           className="flex flex-col lg:flex-row items-center gap-8"
         >
           <div className="lg:w-1/2">
-            <ReactiveImage
+            <DrapeImage
               variant="hoverSwitch"
               src={project.before}
               hoverSrc={project.after}
@@ -501,7 +501,7 @@ export default function ComparisonTool() {
         </div>
       </div>
 
-      <ReactiveImage
+      <DrapeImage
         variant="hoverSwitch"
         src={filterImages.original}
         hoverSrc={filterImages[selectedFilter as keyof typeof filterImages]}
