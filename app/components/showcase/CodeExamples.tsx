@@ -1,5 +1,6 @@
 "use client";
 
+import { Syntax } from "@/web/syntax";
 import { useState } from "react";
 import { Icon } from "@iconify/react";
 import { getDictionary } from "@/app/lib/i18n";
@@ -13,11 +14,14 @@ const codeExamples = [
   {
     title: "Basic Usage",
     description: "Simple implementation with default settings",
-    code: `import { ZoomOnHover } from 'reactive-image';
+    code: `"use client";
+
+import { DrapeImage } from 'drape-image';
 
 function MyComponent() {
   return (
-    <ZoomOnHover
+    <DrapeImage
+      variant="zoomOnHover"
       src="your-image.jpg"
       alt="Description"
       zoomScale={1.2}
@@ -28,11 +32,14 @@ function MyComponent() {
   {
     title: "Advanced Configuration",
     description: "Customized with animations and timing",
-    code: `import { TiltOnHover } from 'reactive-image';
+    code: `"use client";
+
+import { DrapeImage } from 'drape-image';
 
 function MyComponent() {
   return (
-    <TiltOnHover
+    <DrapeImage
+      variant="tiltOnHover"
       src="your-image.jpg"
       alt="Description"
       tiltMax={20}
@@ -53,17 +60,19 @@ function MyComponent() {
   {
     title: "Modal with Custom Backdrop",
     description: "Click expand with blur backdrop and caption",
-    code: `import { ClickExpand } from 'reactive-image';
+    code: `"use client";
+
+import { DrapeImage } from 'drape-image';
 
 function MyComponent() {
   return (
-    <ClickExpand
+    <DrapeImage
+      variant="clickExpand"
       src="your-image.jpg"
       alt="Description"
       modalAnimation="scaleFade"
       backdrop="blur"
       caption="Your image caption here"
-      showCloseButton={true}
     />
   );
 }`,
@@ -71,11 +80,14 @@ function MyComponent() {
   {
     title: "Image Switching",
     description: "Hover to switch between two images",
-    code: `import { HoverSwitch } from 'reactive-image';
+    code: `"use client";
+
+import { DrapeImage } from 'drape-image';
 
 function MyComponent() {
   return (
-    <HoverSwitch
+    <DrapeImage
+      variant="hoverSwitch"
       src="image-default.jpg"
       hoverSrc="image-hover.jpg"
       alt="Description"
@@ -92,11 +104,14 @@ function MyComponent() {
   {
     title: "Pan Reveal Spotlight",
     description: "Reveal a secondary crop with a cursor-following spotlight",
-    code: `import { PanReveal } from 'reactive-image';
+    code: `"use client";
+
+import { DrapeImage } from 'drape-image';
 
 function MyComponent() {
   return (
-    <PanReveal
+    <DrapeImage
+      variant="panReveal"
       src="editorial-wide.jpg"
       secondarySrc="editorial-detail.jpg"
       alt="Editorial reveal"
@@ -128,14 +143,12 @@ export function CodeExamples({ locale, dict }: CodeExamplesProps) {
   };
 
   return (
-    <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-0 bg-neutral-50">
+    <section className="image-doc-example pt-12">
       <div className="container max-w-6xl mx-auto">
         {/* Section Header */}
-        <div className="text-center mb-12 sm:mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-neutral-900 mb-4 sm:mb-6">
-            Code Examples
-          </h2>
-          <p className="text-lg sm:text-xl text-neutral-600 max-w-3xl mx-auto leading-relaxed px-4 sm:px-0">
+        <div className="mb-8">
+          <h2 className="text-2xl font-bold mb-3">Code Examples</h2>
+          <p className="text-base text-neutral-600">
             Ready-to-use code snippets for quick implementation in your React
             applications.
           </p>
@@ -248,7 +261,9 @@ export function CodeExamples({ locale, dict }: CodeExamplesProps) {
               {/* Code Content */}
               <div className="p-3 sm:p-4 lg:p-6 bg-neutral-900">
                 <pre className="text-xs sm:text-sm text-white overflow-x-auto">
-                  <code>{codeExamples[activeExample].code}</code>
+                  <code>
+                    <Syntax code={codeExamples[activeExample].code} dark />
+                  </code>
                 </pre>
               </div>
             </div>
@@ -265,14 +280,14 @@ export function CodeExamples({ locale, dict }: CodeExamplesProps) {
               <div className="space-y-4">
                 <div className="bg-neutral-900 rounded-lg p-3 sm:p-4">
                   <code className="text-green-400 text-xs sm:text-sm">
-                    npm install reactive-image
+                    <Syntax code="npm install drape-image" dark />
                   </code>
                 </div>
                 <div className="text-xs sm:text-sm text-neutral-600">
                   <p>Or using yarn:</p>
                   <div className="bg-neutral-900 rounded-lg p-3 sm:p-4 mt-2">
                     <code className="text-green-400 text-xs sm:text-sm">
-                      yarn add reactive-image
+                      <Syntax code="yarn add drape-image" dark />
                     </code>
                   </div>
                 </div>

@@ -1,6 +1,6 @@
 ---
 title: Başlangıç
-description: ReactiveImage kurulum ve ilk kullanım.
+description: DrapeImage kurulum ve ilk kullanım.
 order: 1
 toc: true
 locale: tr
@@ -9,11 +9,11 @@ slug: getting-started
 
 # Başlangıç
 
-Reactive Image'e hoş geldiniz! Bu kütüphane, güzel ve etkileşimli React görsel componentleri sunar.
+Drape Image'e hoş geldiniz! Bu kütüphane, güzel ve etkileşimli React görsel componentleri sunar.
 
 ## Hızlı Başlangıç
 
-<ReactiveImage
+<DrapeImage
   src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=600&fit=crop&crop=center"
   alt="Orman manzarası demo"
   variant="hoverSwitch"
@@ -25,11 +25,11 @@ Reactive Image'e hoş geldiniz! Bu kütüphane, güzel ve etkileşimli React gö
 Tercih ettiğiniz paket yöneticisi ile kurun:
 
 ```bash
-npm install reactive-image
+npm install drape-image
 # veya
-yarn add reactive-image
+yarn add drape-image
 # veya
-pnpm add reactive-image
+pnpm add drape-image
 ```
 
 ## Temel Kullanım
@@ -37,11 +37,11 @@ pnpm add reactive-image
 Herhangi bir componenti import edip kullanın:
 
 ```jsx
-import { HoverSwitch } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 function MyComponent() {
   return (
-    <HoverSwitch src="görsel.jpg" hoverSrc="hover-görsel.jpg" alt="Açıklama" />
+    <DrapeImage variant="hoverSwitch" src="görsel.jpg" hoverSrc="hover-görsel.jpg" alt="Açıklama" />
   );
 }
 ```
@@ -51,11 +51,11 @@ function MyComponent() {
 PanReveal iki görseli sinematik kaydırma veya maske ile ortaya çıkarır:
 
 ```tsx
-import { PanReveal } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 function SpotlightOrnek() {
   return (
-    <PanReveal
+    <DrapeImage variant="panReveal"
       src="/editorial-wide.jpg"
       secondarySrc="/editorial-detail.jpg"
       alt="Detay vurgusu"

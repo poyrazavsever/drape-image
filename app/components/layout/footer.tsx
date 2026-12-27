@@ -16,17 +16,7 @@ const Footer = () => {
             {/* Brand Section */}
             <div className="md:col-span-2">
               <div className="flex items-center gap-2 mb-4">
-                <img
-                  src="/logo/logo.png"
-                  alt="Reactive Image Logo"
-                  className="w-8 h-8"
-                  onError={(e) => {
-                    e.currentTarget.style.display = "none";
-                  }}
-                />
-                <span className="text-xl font-bold text-neutral-900">
-                  Reactive Image
-                </span>
+                <img src="/brand/logo.svg" alt="Drape Image" width="176" height="31" className="family-logo"/>
               </div>
               <p className="text-neutral-600 mb-6 max-w-md leading-relaxed">
                 Beautiful, interactive React image components with smooth
@@ -35,7 +25,7 @@ const Footer = () => {
               </p>
               <div className="flex items-center gap-4">
                 <Link
-                  href="https://github.com/poyrazavsever/reactive-image"
+                  href="https://github.com/poyrazavsever/drape-image"
                   className="text-neutral-500 hover:text-neutral-900 transition-colors"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -133,7 +123,7 @@ const Footer = () => {
         <div className="border-t border-neutral-200 py-6">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <div className="text-sm text-neutral-600">
-              © 2025 Reactive Image. All rights reserved.
+              © 2025 Drape Image. All rights reserved.
             </div>
 
             {/* Created with Love */}

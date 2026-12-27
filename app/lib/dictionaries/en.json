@@ -20,10 +20,10 @@
   "hero": {
     "badge": "Interactive React Components",
     "title": {
-      "line1": "Beautiful React Image",
-      "line2": "Components"
+      "line1": "Still images.",
+      "line2": "Real motion."
     },
-    "description": "A powerful, interactive, and customizable visual component collection for React applications. Create stunning image experiences with hover effects, animations, and modern interactions.",
+    "description": "Bring photos to life with ten React interactions, from a subtle hover zoom to a full-screen gallery.",
     "buttons": {
       "getStarted": "Get Started",
       "viewExamples": "View Examples"

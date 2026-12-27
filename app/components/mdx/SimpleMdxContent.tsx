@@ -16,7 +16,7 @@ export function SimpleMDXContent({
       )}
       <div className="bg-blue-50 border-l-4 border-blue-500 p-4 mb-6">
         <p className="text-blue-800">
-          <strong>Getting Started with Reactive Image</strong>
+          <strong>Getting Started with Drape Image</strong>
         </p>
         <p className="text-blue-700 mt-2">
           Install the package and start using interactive image components in
@@ -26,16 +26,16 @@ export function SimpleMDXContent({
 
       <h2>Installation</h2>
       <pre className="bg-gray-900 text-white p-4 rounded-lg">
-        <code>{`npm install reactive-image`}</code>
+        <code>{`npm install drape-image`}</code>
       </pre>
 
       <h2>Basic Usage</h2>
       <pre className="bg-gray-900 text-white p-4 rounded-lg">
-        <code>{`import { ReactiveImage } from "reactive-image";
+        <code>{`import { DrapeImage } from "drape-image";
 
 function App() {
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="zoomOnHover"
       src="/image.jpg"
       alt="Demo image"

@@ -23,11 +23,11 @@ The ClickExpand variant transforms images into interactive modal galleries with 
 ## Quick Start
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 export default function Gallery() {
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="clickExpand"
       src="/gallery-image.jpg"
       alt="Beautiful landscape"
@@ -46,7 +46,7 @@ Perfect for smooth, professional transitions.
 
 ```tsx
 // Smooth scale with fade (default)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="scaleFade"
   src="/image1.jpg"
@@ -54,7 +54,7 @@ Perfect for smooth, professional transitions.
 />
 
 // Spring-powered bounce
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="springPop"
   animationDuration={350}
@@ -63,7 +63,7 @@ Perfect for smooth, professional transitions.
 />
 
 // Zoom with bounce effect
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="zoomBounce"
   src="/image3.jpg"
@@ -76,7 +76,7 @@ Great for storytelling and sequential content.
 
 ```tsx
 // Slide from bottom
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="slideUp"
   src="/image4.jpg"
@@ -84,7 +84,7 @@ Great for storytelling and sequential content.
 />
 
 // Slide from top
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="slideDown" 
   src="/image5.jpg"
@@ -92,7 +92,7 @@ Great for storytelling and sequential content.
 />
 
 // Slide from sides
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="slideLeft" // or "slideRight"
   src="/image6.jpg"
@@ -105,7 +105,7 @@ Eye-catching animations for premium experiences.
 
 ```tsx
 // 3D rotation entrance
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="rotateIn"
   animationDuration={400}
@@ -114,7 +114,7 @@ Eye-catching animations for premium experiences.
 />
 
 // 3D flip effect
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="flipIn"
   animationDuration={500}
@@ -129,7 +129,7 @@ Eye-catching animations for premium experiences.
 
 ```tsx
 // Subtle dark overlay
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="dim"
   src="/image.jpg"
@@ -137,7 +137,7 @@ Eye-catching animations for premium experiences.
 />
 
 // Heavy dark overlay
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="dark"
   src="/image.jpg"
@@ -145,7 +145,7 @@ Eye-catching animations for premium experiences.
 />
 
 // No backdrop (transparent)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="none"
   src="/image.jpg"
@@ -157,7 +157,7 @@ Eye-catching animations for premium experiences.
 
 ```tsx
 // Blur effect
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="blur"
   src="/image.jpg"
@@ -165,7 +165,7 @@ Eye-catching animations for premium experiences.
 />
 
 // Glassmorphism
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="glass"
   src="/image.jpg"
@@ -177,7 +177,7 @@ Eye-catching animations for premium experiences.
 
 ```tsx
 // Custom colored overlay
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="dim"
   customBackdrop={{
@@ -188,7 +188,7 @@ Eye-catching animations for premium experiences.
 />
 
 // Advanced glassmorphism
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="glass"
   customBackdrop={{
@@ -206,7 +206,7 @@ Control the maximum dimensions of your modal for different use cases.
 
 ```tsx
 // Compact size (400x300px max)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="sm"
   src="/thumbnail.jpg"
@@ -214,7 +214,7 @@ Control the maximum dimensions of your modal for different use cases.
 />
 
 // Medium size (600x450px max)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="md"
   src="/portrait.jpg"
@@ -222,7 +222,7 @@ Control the maximum dimensions of your modal for different use cases.
 />
 
 // Large size (800x600px max)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="lg"
   src="/landscape.jpg"
@@ -230,7 +230,7 @@ Control the maximum dimensions of your modal for different use cases.
 />
 
 // Extra large (1200x800px max)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="xl"
   src="/high-res.jpg"
@@ -238,7 +238,7 @@ Control the maximum dimensions of your modal for different use cases.
 />
 
 // Full viewport (95% coverage)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="full"
   src="/panorama.jpg"
@@ -246,7 +246,7 @@ Control the maximum dimensions of your modal for different use cases.
 />
 
 // Auto-responsive (default)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="auto"
   src="/adaptive.jpg"
@@ -260,7 +260,7 @@ Add descriptions and custom styling to your modals.
 
 ```tsx
 // Simple caption
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   src="/artwork.jpg"
   alt="Digital artwork"
@@ -268,7 +268,7 @@ Add descriptions and custom styling to your modals.
 />
 
 // Custom modal styling
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   src="/photo.jpg"
   alt="Professional photo"
@@ -284,7 +284,7 @@ Add descriptions and custom styling to your modals.
 Fine-tune user interaction and behavior.
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   src="/interactive.jpg"
   alt="Interactive demo"
@@ -319,7 +319,7 @@ export default function PhotoGallery() {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
       {galleryImages.map((image, index) => (
-        <ReactiveImage
+        <DrapeImage
           key={index}
           variant="clickExpand"
           src={image.src}
@@ -347,7 +347,7 @@ export default function PortfolioItem() {
 
   return (
     <div className="portfolio-item">
-      <ReactiveImage
+      <DrapeImage
         variant="clickExpand"
         src="/portfolio/project-hero.jpg"
         alt="E-commerce website redesign"
@@ -369,7 +369,7 @@ export default function PortfolioItem() {
 For advanced use cases, use the underlying hook directly:
 
 ```tsx
-import { useClickExpand } from "reactive-image/ClickExpand";
+import { useClickExpand } from "drape-image/ClickExpand";
 
 export default function CustomModal() {
   const { state, handlers, modalProps } = useClickExpand({
@@ -507,4 +507,4 @@ type ModalSize =
 
 ---
 
-*Need help with implementation? Check our [examples repository](https://github.com/poyrazavsever/reactive-image/tree/main/examples) or [open an issue](https://github.com/poyrazavsever/reactive-image/issues).*
+*Need help with implementation? Check our [examples repository](https://github.com/poyrazavsever/drape-image/tree/main/examples) or [open an issue](https://github.com/poyrazavsever/drape-image/issues).*

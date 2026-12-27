@@ -24,11 +24,11 @@ ZoomOnHover varyantı, açık ve çekici ölçekleme efektleri ile görsellerin 
 ## Hızlı Başlangıç
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 export default function YakınlaştırılabilirGörsel() {
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="zoomOnHover"
       src="/ayrıntılı-ürün.jpg"
       alt="Yakınlaştırılabilir ürün görseli"
@@ -48,7 +48,7 @@ Genel kullanımlar ve UI öğeleri için basit ama etkili ölçekleme.
 
 ```tsx
 // Pürüzsüz yakınlaştırma (varsayılan)
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/ürün-görseli.jpg"
   alt="Temel yakınlaştırma demo"
@@ -57,7 +57,7 @@ Genel kullanımlar ve UI öğeleri için basit ama etkili ölçekleme.
 />
 
 // Hızlı yakınlaştırma
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/hızlı-demo.jpg"
   alt="Hızlı yakınlaştırma efekti"
@@ -69,7 +69,7 @@ Genel kullanımlar ve UI öğeleri için basit ama etkili ölçekleme.
 />
 
 // Yumuşak gecikmeli
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/yumuşak-gecikmeli.jpg"
   alt="Gecikmeli yakınlaştırma"
@@ -83,7 +83,7 @@ Genel kullanımlar ve UI öğeleri için basit ama etkili ölçekleme.
 />
 
 // Elastik yakınlaştırma
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/elastik-zoom.jpg"
   alt="Elastik yakınlaştırma efekti"
@@ -102,7 +102,7 @@ Yakınlaştırmanın hangi noktadan gerçekleşeceğini kontrol edin.
 
 ```tsx
 // İmleç pozisyonundan yakınlaştır
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/imleç-takipli.jpg"
   alt="İmleç takipli yakınlaştırma"
@@ -112,7 +112,7 @@ Yakınlaştırmanın hangi noktadan gerçekleşeceğini kontrol edin.
 />
 
 // Merkez noktasından yakınlaştır
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/merkez-yakınlaştırma.jpg"
   alt="Merkez yakınlaştırma"
@@ -122,7 +122,7 @@ Yakınlaştırmanın hangi noktadan gerçekleşeceğini kontrol edin.
 />
 
 // Özel nokta yakınlaştırma
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/özel-nokta.jpg"
   alt="Özel nokta yakınlaştırma"
@@ -134,7 +134,7 @@ Yakınlaştırmanın hangi noktadan gerçekleşeceğini kontrol edin.
 // Karşılaştırma düzeni
 <div className="grid grid-cols-2 gap-8">
   <div className="text-center">
-    <ReactiveImage
+    <DrapeImage
       variant="zoomOnHover"
       src="/karşılaştırma-demo.jpg"
       alt="İmleç yakınlaştırması"
@@ -147,7 +147,7 @@ Yakınlaştırmanın hangi noktadan gerçekleşeceğini kontrol edin.
   </div>
 
   <div className="text-center">
-    <ReactiveImage
+    <DrapeImage
       variant="zoomOnHover"
       src="/karşılaştırma-demo.jpg"
       alt="Merkez yakınlaştırması"
@@ -167,7 +167,7 @@ Ayrıntılı inceleme ve profesyonel görsel gezinti için gelişmiş efektler.
 
 ```tsx
 // Büyüteç lens efekti
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/büyüteç-demo.jpg"
   alt="Büyüteç lens efekti"
@@ -183,7 +183,7 @@ Ayrıntılı inceleme ve profesyonel görsel gezinti için gelişmiş efektler.
 />
 
 // Odak yakınlaştırması
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/odak-demo.jpg"
   alt="Odak yakınlaştırma efekti"
@@ -196,7 +196,7 @@ Ayrıntılı inceleme ve profesyonel görsel gezinti için gelişmiş efektler.
 />
 
 // Köşe yakınlaştırması
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/köşe-yakınlaştırma.jpg"
   alt="Köşe yakınlaştırma efekti"
@@ -206,7 +206,7 @@ Ayrıntılı inceleme ve profesyonel görsel gezinti için gelişmiş efektler.
 />
 
 // Çoklu seviye yakınlaştırma
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/çoklu-seviye.jpg"
   alt="Çoklu seviye yakınlaştırma"
@@ -223,7 +223,7 @@ Yaratıcı görsel deneyimler için özel animasyon türleri.
 
 ```tsx
 // Ken Burns efekti
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/ken-burns-demo.jpg"
   alt="Ken Burns yakınlaştırma"
@@ -236,7 +236,7 @@ Yaratıcı görsel deneyimler için özel animasyon türleri.
 />
 
 // Dalga yakınlaştırması
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/dalga-yakınlaştırma.jpg"
   alt="Dalga yakınlaştırma efekti"
@@ -249,7 +249,7 @@ Yaratıcı görsel deneyimler için özel animasyon türleri.
 />
 
 // Parça yakınlaştırması
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/parça-yakınlaştırma.jpg"
   alt="Parça yakınlaştırma efekti"
@@ -262,7 +262,7 @@ Yaratıcı görsel deneyimler için özel animasyon türleri.
 />
 
 // Radyal yakınlaştırma
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/radyal-yakınlaştırma.jpg"
   alt="Radyal yakınlaştırma efekti"
@@ -281,7 +281,7 @@ Yakınlaştırma yoğunluğunu ve çoklu seviye etkileşimlerini yönetin.
 
 ```tsx
 // Hafif yakınlaştırma (UI öğeleri için)
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/hafif-yakınlaştırma.jpg"
   alt="Hafif UI yakınlaştırması"
@@ -291,7 +291,7 @@ Yakınlaştırma yoğunluğunu ve çoklu seviye etkileşimlerini yönetin.
 />
 
 // Orta yakınlaştırma (ürün görselleri için)
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/orta-yakınlaştırma.jpg"
   alt="Ürün yakınlaştırması"
@@ -301,7 +301,7 @@ Yakınlaştırma yoğunluğunu ve çoklu seviye etkileşimlerini yönetin.
 />
 
 // Güçlü yakınlaştırma (ayrıntılı inceleme için)
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/güçlü-yakınlaştırma.jpg"
   alt="Ayrıntılı inceleme yakınlaştırması"
@@ -312,7 +312,7 @@ Yakınlaştırma yoğunluğunu ve çoklu seviye etkileşimlerini yönetin.
 />
 
 // Çoklu seviye yakınlaştırma
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/çoklu-seviye-demo.jpg"
   alt="Çoklu seviye yakınlaştırma"
@@ -326,7 +326,7 @@ Yakınlaştırma yoğunluğunu ve çoklu seviye etkileşimlerini yönetin.
 <div className="grid grid-cols-3 gap-4">
   {[1.3, 2.0, 3.5].map((ölçek, index) => (
     <div key={index} className="text-center">
-      <ReactiveImage
+      <DrapeImage
         variant="zoomOnHover"
         src="/ölçek-demo.jpg"
         alt={`${ölçek}x yakınlaştırma`}
@@ -347,7 +347,7 @@ Dinamik fare pozisyonu bazlı görsel konumlandırma sistemi.
 
 ```tsx
 // Gelişmiş imleç takibi
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/imleç-takip-demo.jpg"
   alt="Gelişmiş imleç takipli yakınlaştırma"
@@ -366,7 +366,7 @@ Dinamik fare pozisyonu bazlı görsel konumlandırma sistemi.
 />
 
 // Pan & yakınlaştırma
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/pan-yakınlaştırma.jpg"
   alt="Pan ve yakınlaştırma"
@@ -381,7 +381,7 @@ Dinamik fare pozisyonu bazlı görsel konumlandırma sistemi.
 />
 
 // Sınırlı alan yakınlaştırması
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/sınırlı-alan.jpg"
   alt="Sınırlı alan yakınlaştırması"
@@ -403,7 +403,7 @@ Yakınlaştırma animasyon yanıt verme hızı ve pürüzsüzlüğü için ince 
 
 ```tsx
 // Ultra hızlı yanıt
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/hızlı-yanıt.jpg"
   alt="Ultra hızlı yakınlaştırma"
@@ -417,7 +417,7 @@ Yakınlaştırma animasyon yanıt verme hızı ve pürüzsüzlüğü için ince 
 />
 
 // Dengeli performans
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/dengeli-performans.jpg"
   alt="Dengeli yakınlaştırma"
@@ -431,7 +431,7 @@ Yakınlaştırma animasyon yanıt verme hızı ve pürüzsüzlüğü için ince 
 />
 
 // Sinematik geçiş
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/sinematik-geçiş.jpg"
   alt="Sinematik yakınlaştırma"
@@ -445,7 +445,7 @@ Yakınlaştırma animasyon yanıt verme hızı ve pürüzsüzlüğü için ince 
 />
 
 // Özel gecikme ve easing
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/özel-zamanlama.jpg"
   alt="Özel zamanlamılı yakınlaştırma"
@@ -466,7 +466,7 @@ Yakınlaştırma animasyon yanıt verme hızı ve pürüzsüzlüğü için ince 
 
 ```tsx
 // Çimdikleme yakınlaştırma etkin
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/çimdikleme-demo.jpg"
   alt="Çimdikleme yakınlaştırma demo"
@@ -482,7 +482,7 @@ Yakınlaştırma animasyon yanıt verme hızı ve pürüzsüzlüğü için ince 
 />
 
 // Mobil optimize ayarlar
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/mobil-optimize.jpg"
   alt="Mobil optimize yakınlaştırma"
@@ -500,7 +500,7 @@ Yakınlaştırma animasyon yanıt verme hızı ve pürüzsüzlüğü için ince 
 />
 
 // Tablet özel ayarlar
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/tablet-demo.jpg"
   alt="Tablet yakınlaştırma demo"
@@ -522,7 +522,7 @@ Lens efektleri, sınır kontrolleri ve özel davranışlar.
 
 ```tsx
 // Özelleştirilmiş büyüteç lensi
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/özel-büyüteç.jpg"
   alt="Özelleştirilmiş büyüteç"
@@ -539,7 +539,7 @@ Lens efektleri, sınır kontrolleri ve özel davranışlar.
 />
 
 // Sınırlı yakınlaştırma alanı
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/sınırlı-alan-demo.jpg"
   alt="Sınırlı yakınlaştırma alanı"
@@ -556,7 +556,7 @@ Lens efektleri, sınır kontrolleri ve özel davranışlar.
 />
 
 // Çoklu katman yakınlaştırması
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/çoklu-katman.jpg"
   alt="Çoklu katman yakınlaştırma"
@@ -570,7 +570,7 @@ Lens efektleri, sınır kontrolleri ve özel davranışlar.
 />
 
 // Adaptif yakınlaştırma
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/adaptif-yakınlaştırma.jpg"
   alt="Adaptif yakınlaştırma"
@@ -640,7 +640,7 @@ export default function TakipEdilen_Yakınlaştırma() {
   };
 
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="zoomOnHover"
       src="/takip-edilen-yakınlaştırma.jpg"
       alt="Analitik takipli yakınlaştırma"
@@ -663,7 +663,7 @@ Karmaşık tasarımlar ve durum tabanlı stilleme için CSS sınıfları ile bir
 
 ```tsx
 // Yakınlaştırma sırasında dinamik stilleme
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/stilli-yakınlaştırma.jpg"
   alt="Dinamik stilli yakınlaştırma"
@@ -683,7 +683,7 @@ Karmaşık tasarımlar ve durum tabanlı stilleme için CSS sınıfları ile bir
 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
   {galeriGörselleri.map((görsel, index) => (
     <div key={index} className="bg-white rounded-xl shadow-sm overflow-hidden group">
-      <ReactiveImage
+      <DrapeImage
         variant="zoomOnHover"
         src={görsel.url}
         alt={görsel.başlık}
@@ -756,7 +756,7 @@ export default function EticaretÜrünGalerisi() {
             className="bg-white rounded-2xl shadow-lg overflow-hidden"
           >
             <div className="relative bg-gray-50">
-              <ReactiveImage
+              <DrapeImage
                 variant="zoomOnHover"
                 src={ürün.ana}
                 alt={ürün.isim}
@@ -862,7 +862,7 @@ export default function SanatGalerisi() {
           {sanatEserleri.map((eser, index) => (
             <div key={index} className="text-center">
               <div className="mb-6 relative">
-                <ReactiveImage
+                <DrapeImage
                   variant="zoomOnHover"
                   src={eser.görsel}
                   alt={eser.başlık}
@@ -957,7 +957,7 @@ export default function MimariPortfolio() {
               className="bg-white rounded-xl shadow-lg overflow-hidden group"
             >
               <div className="relative">
-                <ReactiveImage
+                <DrapeImage
                   variant="zoomOnHover"
                   src={proje.görsel}
                   alt={proje.isim}
@@ -1144,7 +1144,7 @@ type CursorTrackingSettings = {
 
 ```tsx
 // Kullanıcı tercihlerini saygı göster
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/erişilebilir-yakınlaştırma.jpg"
   alt="Erişilebilir yakınlaştırma görseli"
