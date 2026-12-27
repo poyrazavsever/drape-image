@@ -20,10 +20,10 @@
   "hero": {
     "badge": "İnteraktif React Bileşenleri",
     "title": {
-      "line1": "Güzel React Görsel",
-      "line2": "Bileşenleri"
+      "line1": "Tek bir görsel.",
+      "line2": "On farklı efekt."
     },
-    "description": "React uygulamalarınız için güçlü, interaktif ve özelleştirilebilir görsel bileşen koleksiyonu. Hover efektleri, animasyonlar ve modern etkileşimlerle muhteşem görsel deneyimler oluşturun.",
+    "description": "React için on farklı efektle fotoğraflara hareket kat. Yakınlaştırma, eğim ve katman efektlerini dene.",
     "buttons": {
       "getStarted": "Başlayın",
       "viewExamples": "Örnekleri Görün"

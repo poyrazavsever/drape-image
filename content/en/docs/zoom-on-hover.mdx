@@ -24,11 +24,11 @@ The ZoomOnHover variant creates smooth zoom effects that respond to mouse hover,
 ## Quick Start
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 export default function ProductPreview() {
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="zoomOnHover"
       src="/product-image.jpg"
       alt="Product preview with zoom"
@@ -49,7 +49,7 @@ Simple and reliable zoom animations for most use cases.
 
 ```tsx
 // Simple scale (default)
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/product.jpg"
   alt="Simple zoom effect"
@@ -58,7 +58,7 @@ Simple and reliable zoom animations for most use cases.
 />
 
 // Scale with fade
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/gallery-item.jpg"
   alt="Scale with fade"
@@ -68,7 +68,7 @@ Simple and reliable zoom animations for most use cases.
 />
 
 // Scale with slide
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/card-image.jpg"
   alt="Scale with slide effect"
@@ -83,7 +83,7 @@ Add movement and rotation for more engaging interactions.
 
 ```tsx
 // Scale with rotation
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/creative-image.jpg"
   alt="Zoom with rotation"
@@ -93,7 +93,7 @@ Add movement and rotation for more engaging interactions.
 />
 
 // 3D perspective zoom
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/hero-image.jpg"
   alt="3D perspective zoom"
@@ -103,7 +103,7 @@ Add movement and rotation for more engaging interactions.
 />
 
 // Scale with blur
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/artistic-photo.jpg"
   alt="Artistic blur zoom"
@@ -119,7 +119,7 @@ Playful animations with spring physics for modern interfaces.
 
 ```tsx
 // Elastic zoom
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/modern-ui.jpg"
   alt="Elastic zoom effect"
@@ -132,7 +132,7 @@ Playful animations with spring physics for modern interfaces.
 />
 
 // Bounce effect
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/playful-image.jpg"
   alt="Bouncy zoom effect"
@@ -145,7 +145,7 @@ Playful animations with spring physics for modern interfaces.
 />
 
 // Pulse animation
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/button-like.jpg"
   alt="Pulse zoom effect"
@@ -161,7 +161,7 @@ Control where the zoom effect originates for different interaction patterns.
 
 ```tsx
 // Center origin (default)
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/center-zoom.jpg"
   alt="Center zoom origin"
@@ -171,7 +171,7 @@ Control where the zoom effect originates for different interaction patterns.
 
 // Corner origins for asymmetric effects
 <div className="grid grid-cols-2 gap-4">
-  <ReactiveImage
+  <DrapeImage
     variant="zoomOnHover"
     src="/corner-demo.jpg"
     alt="Top-left zoom"
@@ -179,7 +179,7 @@ Control where the zoom effect originates for different interaction patterns.
     zoomScale={1.3}
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="zoomOnHover"
     src="/corner-demo.jpg"
     alt="Top-right zoom"
@@ -187,7 +187,7 @@ Control where the zoom effect originates for different interaction patterns.
     zoomScale={1.3}
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="zoomOnHover"
     src="/corner-demo.jpg"
     alt="Bottom-left zoom"
@@ -195,7 +195,7 @@ Control where the zoom effect originates for different interaction patterns.
     zoomScale={1.3}
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="zoomOnHover"
     src="/corner-demo.jpg"
     alt="Bottom-right zoom"
@@ -206,7 +206,7 @@ Control where the zoom effect originates for different interaction patterns.
 
 // Edge origins for directional effects
 <div className="flex gap-4 justify-center">
-  <ReactiveImage
+  <DrapeImage
     variant="zoomOnHover"
     src="/edge-demo.jpg"
     alt="Left edge zoom"
@@ -214,7 +214,7 @@ Control where the zoom effect originates for different interaction patterns.
     zoomScale={1.25}
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="zoomOnHover"
     src="/edge-demo.jpg"
     alt="Top edge zoom"
@@ -222,7 +222,7 @@ Control where the zoom effect originates for different interaction patterns.
     zoomScale={1.25}
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="zoomOnHover"
     src="/edge-demo.jpg"
     alt="Right edge zoom"
@@ -230,7 +230,7 @@ Control where the zoom effect originates for different interaction patterns.
     zoomScale={1.25}
   />
 
-  <ReactiveImage
+  <DrapeImage
     variant="zoomOnHover"
     src="/edge-demo.jpg"
     alt="Bottom edge zoom"
@@ -246,7 +246,7 @@ Interactive zoom that follows mouse position for exploration interfaces.
 
 ```tsx
 // Cursor-following zoom
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/detailed-image.jpg"
   alt="Interactive cursor zoom"
@@ -257,7 +257,7 @@ Interactive zoom that follows mouse position for exploration interfaces.
 />
 
 // Magnifying glass effect
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/high-detail.jpg"
   alt="Magnifying glass effect"
@@ -278,7 +278,7 @@ Fine-tune animation responsiveness and visual feedback.
 
 ```tsx
 // Fast responsive zoom
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/ui-element.jpg"
   alt="Fast zoom response"
@@ -292,7 +292,7 @@ Fine-tune animation responsiveness and visual feedback.
 />
 
 // Smooth professional zoom
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/portfolio-item.jpg"
   alt="Professional smooth zoom"
@@ -306,7 +306,7 @@ Fine-tune animation responsiveness and visual feedback.
 />
 
 // Dramatic artistic zoom
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/artistic-piece.jpg"
   alt="Dramatic zoom effect"
@@ -326,7 +326,7 @@ Customize overflow behavior, opacity effects, and interaction patterns.
 
 ```tsx
 // Contained zoom (prevents overflow)
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/contained-zoom.jpg"
   alt="Contained zoom effect"
@@ -336,7 +336,7 @@ Customize overflow behavior, opacity effects, and interaction patterns.
 />
 
 // Multi-effect combination
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/complex-effect.jpg"
   alt="Complex multi-effect zoom"
@@ -348,7 +348,7 @@ Customize overflow behavior, opacity effects, and interaction patterns.
 />
 
 // Touch-enabled zoom
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/mobile-friendly.jpg"
   alt="Touch-enabled zoom"
@@ -381,7 +381,7 @@ export default function TrackedZoomImage() {
   };
 
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="zoomOnHover"
       src="/tracked-image.jpg"
       alt="Analytics-tracked zoom"
@@ -400,7 +400,7 @@ Combine with CSS classes for complex designs and state-based styling.
 
 ```tsx
 // Dynamic styling during zoom
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/styled-image.jpg"
   alt="Dynamic styled zoom"
@@ -419,7 +419,7 @@ Combine with CSS classes for complex designs and state-based styling.
 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
   {imageGallery.map((item, index) => (
     <div key={index} className="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow">
-      <ReactiveImage
+      <DrapeImage
         variant="zoomOnHover"
         src={item.image}
         alt={item.title}
@@ -492,7 +492,7 @@ export default function ProductGrid() {
                 </span>
               )}
 
-              <ReactiveImage
+              <DrapeImage
                 variant="zoomOnHover"
                 src={product.image}
                 alt={product.name}
@@ -588,7 +588,7 @@ export default function PhotographyPortfolio() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {portfolioImages.map((image, index) => (
             <div key={image.id} className="group relative">
-              <ReactiveImage
+              <DrapeImage
                 variant="zoomOnHover"
                 src={image.src}
                 alt={image.title}
@@ -676,7 +676,7 @@ export default function InteractiveExplorer() {
       </div>
 
       <div className="relative">
-        <ReactiveImage
+        <DrapeImage
           variant="zoomOnHover"
           src={explorationImages[selectedImage].src}
           alt={explorationImages[selectedImage].title}
@@ -810,7 +810,7 @@ type ZoomTiming = {
 
 ```tsx
 // Respects user motion preferences
-<ReactiveImage
+<DrapeImage
   variant="zoomOnHover"
   src="/accessible-zoom.jpg"
   alt="Accessible zoom image"

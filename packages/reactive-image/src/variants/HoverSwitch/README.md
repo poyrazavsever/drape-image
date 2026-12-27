@@ -17,9 +17,9 @@ Advanced hover switch component with multiple animations and performance optimiz
 ### Basic Usage
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   src="/original.jpg"
   hoverSrc="/hover.jpg"
@@ -31,7 +31,7 @@ import { ReactiveImage } from "reactive-image";
 
 ```tsx
 // Fade animation (default)
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   animation="fade"
   src="/image1.jpg"
@@ -40,7 +40,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Slide animation
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   animation="slide"
   src="/image1.jpg"
@@ -49,7 +49,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Zoom animation
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   animation="zoom"
   src="/image1.jpg"
@@ -58,7 +58,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // 3D Rotate animation
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   animation="rotateY"
   src="/image1.jpg"
@@ -70,7 +70,7 @@ import { ReactiveImage } from "reactive-image";
 ### Custom Timing
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   animation="zoom"
   timing={{
@@ -87,7 +87,7 @@ import { ReactiveImage } from "reactive-image";
 ### Performance Options
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   preloadHover={true} // Preload hover image for better UX
   disableLazy={false} // Keep lazy loading enabled
@@ -100,7 +100,7 @@ import { ReactiveImage } from "reactive-image";
 ### Touch Device Support
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   enableTouch={true} // Enable touch support for mobile
   src="/image1.jpg"
@@ -112,7 +112,7 @@ import { ReactiveImage } from "reactive-image";
 ### Event Callbacks
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   onAnimationStart={() => console.log("Animation started")}
   onAnimationEnd={() => console.log("Animation finished")}
@@ -125,7 +125,7 @@ import { ReactiveImage } from "reactive-image";
 ### Advanced Styling
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="hoverSwitch"
   className="my-container"
   imgClassName="rounded-lg shadow-lg"

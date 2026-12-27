@@ -1,6 +1,6 @@
 ---
 title: Getting Started
-description: Install and render your first ReactiveImage.
+description: Install and render your first DrapeImage.
 order: 1
 toc: true
 locale: en
@@ -9,11 +9,11 @@ slug: getting-started
 
 # Getting Started
 
-Welcome to Reactive Image! This library provides beautiful, interactive React image components with smooth animations.
+Welcome to Drape Image! This library provides beautiful, interactive React image components with smooth animations.
 
 ## Quick Start
 
-<ReactiveImage
+<DrapeImage
   src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop&crop=center"
   alt="Mountain landscape demo"
   variant="zoomOnHover"
@@ -25,11 +25,11 @@ Welcome to Reactive Image! This library provides beautiful, interactive React im
 Install using your preferred package manager:
 
 ```bash
-npm install reactive-image
+npm install drape-image
 # or
-yarn add reactive-image
+yarn add drape-image
 # or
-pnpm add reactive-image
+pnpm add drape-image
 ```
 
 ## Basic Usage
@@ -37,10 +37,10 @@ pnpm add reactive-image
 Import and use any component:
 
 ```jsx
-import { ZoomOnHover } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 function MyComponent() {
-  return <ZoomOnHover src="your-image.jpg" alt="Description" zoomScale={1.2} />;
+  return <DrapeImage variant="zoomOnHover" src="your-image.jpg" alt="Description" zoomScale={1.2} />;
 }
 ```
 
@@ -49,11 +49,11 @@ function MyComponent() {
 PanReveal reveals a secondary crop or image with cinematic transitions:
 
 ```tsx
-import { PanReveal } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 function SpotlightReveal() {
   return (
-    <PanReveal
+    <DrapeImage variant="panReveal"
       src="/editorial-wide.jpg"
       secondarySrc="/editorial-detail.jpg"
       alt="Editorial highlight"

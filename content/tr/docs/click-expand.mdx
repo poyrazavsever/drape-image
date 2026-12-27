@@ -23,11 +23,11 @@ ClickExpand varyantı, görselleri sofistike animasyonlar, özelleştirilebilir 
 ## Hızlı Başlangıç
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 export default function Galeri() {
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="clickExpand"
       src="/galeri-görseli.jpg"
       alt="Güzel manzara"
@@ -47,7 +47,7 @@ Pürüzsüz, profesyonel geçişler için mükemmel.
 
 ```tsx
 // Pürüzsüz ölçek ve geçiş (varsayılan)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="scaleFade"
   src="/görsel1.jpg"
@@ -55,7 +55,7 @@ Pürüzsüz, profesyonel geçişler için mükemmel.
 />
 
 // Yaylı animasyon
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="springPop"
   animationDuration={350}
@@ -64,7 +64,7 @@ Pürüzsüz, profesyonel geçişler için mükemmel.
 />
 
 // Yakınlaştırma ve sıçrama efekti
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="zoomBounce"
   src="/görsel3.jpg"
@@ -78,7 +78,7 @@ Hikaye anlatımı ve sıralı içerik için harika.
 
 ```tsx
 // Alttan kaydırma
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="slideUp"
   src="/görsel4.jpg"
@@ -86,7 +86,7 @@ Hikaye anlatımı ve sıralı içerik için harika.
 />
 
 // Üstten kaydırma
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="slideDown"
   src="/görsel5.jpg"
@@ -94,7 +94,7 @@ Hikaye anlatımı ve sıralı içerik için harika.
 />
 
 // Yanlardan kaydırma
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="slideLeft" // veya "slideRight"
   src="/görsel6.jpg"
@@ -108,7 +108,7 @@ Premium deneyimler için göz alıcı animasyonlar.
 
 ```tsx
 // 3D dönme girişi
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="rotateIn"
   animationDuration={400}
@@ -117,7 +117,7 @@ Premium deneyimler için göz alıcı animasyonlar.
 />
 
 // 3D çevirme efekti
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="flipIn"
   animationDuration={500}
@@ -132,7 +132,7 @@ Premium deneyimler için göz alıcı animasyonlar.
 
 ```tsx
 // Hafif koyu kaplama
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="dim"
   src="/görsel.jpg"
@@ -140,7 +140,7 @@ Premium deneyimler için göz alıcı animasyonlar.
 />
 
 // Ağır koyu kaplama
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="dark"
   src="/görsel.jpg"
@@ -148,7 +148,7 @@ Premium deneyimler için göz alıcı animasyonlar.
 />
 
 // Arkaplan yok (şeffaf)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="none"
   src="/görsel.jpg"
@@ -160,7 +160,7 @@ Premium deneyimler için göz alıcı animasyonlar.
 
 ```tsx
 // Bulanıklık efekti
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="blur"
   src="/görsel.jpg"
@@ -168,7 +168,7 @@ Premium deneyimler için göz alıcı animasyonlar.
 />
 
 // Camvari görünüm
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="glass"
   src="/görsel.jpg"
@@ -180,7 +180,7 @@ Premium deneyimler için göz alıcı animasyonlar.
 
 ```tsx
 // Özel renkli kaplama
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="dim"
   customBackdrop={{
@@ -191,7 +191,7 @@ Premium deneyimler için göz alıcı animasyonlar.
 />
 
 // Gelişmiş camvari görünüm
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="glass"
   customBackdrop={{
@@ -209,7 +209,7 @@ Farklı kullanım durumları için modal'ın maksimum boyutlarını kontrol edin
 
 ```tsx
 // Kompakt boyut (400x300px max)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="sm"
   src="/küçük-resim.jpg"
@@ -217,7 +217,7 @@ Farklı kullanım durumları için modal'ın maksimum boyutlarını kontrol edin
 />
 
 // Orta boyut (600x450px max)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="md"
   src="/portre.jpg"
@@ -225,7 +225,7 @@ Farklı kullanım durumları için modal'ın maksimum boyutlarını kontrol edin
 />
 
 // Büyük boyut (800x600px max)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="lg"
   src="/manzara.jpg"
@@ -233,7 +233,7 @@ Farklı kullanım durumları için modal'ın maksimum boyutlarını kontrol edin
 />
 
 // Çok büyük (1200x800px max)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="xl"
   src="/yüksek-çözünürlük.jpg"
@@ -241,7 +241,7 @@ Farklı kullanım durumları için modal'ın maksimum boyutlarını kontrol edin
 />
 
 // Tam görünüm (%95 kaplama)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="full"
   src="/panorama.jpg"
@@ -249,7 +249,7 @@ Farklı kullanım durumları için modal'ın maksimum boyutlarını kontrol edin
 />
 
 // Otomatik-uyumlu (varsayılan)
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalSize="auto"
   src="/uyarlanabilir.jpg"
@@ -263,7 +263,7 @@ Modal'larınıza açıklamalar ve özel stil ekleyin.
 
 ```tsx
 // Basit başlık
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   src="/sanat-eseri.jpg"
   alt="Dijital sanat eseri"
@@ -271,7 +271,7 @@ Modal'larınıza açıklamalar ve özel stil ekleyin.
 />
 
 // Özel modal stili
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   src="/fotoğraf.jpg"
   alt="Profesyonel fotoğraf"
@@ -287,7 +287,7 @@ Modal'larınıza açıklamalar ve özel stil ekleyin.
 Kullanıcı etkileşimini ve davranışı ince ayarlayın.
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   src="/etkileşimli.jpg"
   alt="Etkileşimli demo"
@@ -326,7 +326,7 @@ export default function FotoğrafGalerisi() {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
       {galeriGörselleri.map((görsel, index) => (
-        <ReactiveImage
+        <DrapeImage
           key={index}
           variant="clickExpand"
           src={görsel.src}
@@ -354,7 +354,7 @@ export default function PortföyÖğesi() {
 
   return (
     <div className="portföy-öğesi">
-      <ReactiveImage
+      <DrapeImage
         variant="clickExpand"
         src="/portföy/proje-ana.jpg"
         alt="E-ticaret web sitesi yeniden tasarımı"
@@ -376,7 +376,7 @@ export default function PortföyÖğesi() {
 Gelişmiş kullanım durumları için alttaki hook'u doğrudan kullanın:
 
 ```tsx
-import { useClickExpand } from "reactive-image/ClickExpand";
+import { useClickExpand } from "drape-image/ClickExpand";
 
 export default function ÖzelModal() {
   const { state, handlers, modalProps } = useClickExpand({
@@ -509,4 +509,4 @@ type ModalSize =
 
 ---
 
-_Uygulama konusunda yardıma mı ihtiyacınız var? [Örnekler deposunu](https://github.com/poyrazavsever/reactive-image/tree/main/examples) kontrol edin veya [bir sorun açın](https://github.com/poyrazavsever/reactive-image/issues)._
+_Uygulama konusunda yardıma mı ihtiyacınız var? [Örnekler deposunu](https://github.com/poyrazavsever/drape-image/tree/main/examples) kontrol edin veya [bir sorun açın](https://github.com/poyrazavsever/drape-image/issues)._

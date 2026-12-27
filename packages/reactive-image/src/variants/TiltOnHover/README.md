@@ -19,9 +19,9 @@ Advanced 3D tilt effect component with multiple animation types and interactive 
 ### Basic Usage
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   src="/image.jpg"
   alt="Image description"
@@ -33,7 +33,7 @@ import { ReactiveImage } from "reactive-image";
 
 ```tsx
 // Basic tilt (default)
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   animation="basic"
   tiltMax={12}
@@ -42,7 +42,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Glare effect
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   animation="glare"
   tiltMax={10}
@@ -57,7 +57,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Scale with tilt
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   animation="scale"
   tiltMax={15}
@@ -67,7 +67,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // 3D perspective
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   animation="perspective"
   tiltMax={20}
@@ -81,7 +81,7 @@ import { ReactiveImage } from "reactive-image";
 
 ```tsx
 // Both axes (default)
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   axis="both"
   tiltMax={15}
@@ -90,7 +90,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // X-axis only (horizontal tilt)
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   axis="x"
   tiltMax={10}
@@ -99,7 +99,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Y-axis only (vertical tilt)
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   axis="y"
   tiltMax={10}
@@ -112,7 +112,7 @@ import { ReactiveImage } from "reactive-image";
 
 ```tsx
 // Magnetic attraction
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   animation="magnetic"
   tiltMax={12}
@@ -121,7 +121,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Floating with shadow
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   animation="float"
   tiltMax={8}
@@ -131,7 +131,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Parallax effect
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   animation="parallax"
   tiltMax={15}
@@ -143,7 +143,7 @@ import { ReactiveImage } from "reactive-image";
 ### Custom Timing
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   animation="elastic"
   timing={{
@@ -161,7 +161,7 @@ import { ReactiveImage } from "reactive-image";
 
 ```tsx
 // Touch support
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   enableTouch={true}
   tiltMax={10}
@@ -170,7 +170,7 @@ import { ReactiveImage } from "reactive-image";
 />
 
 // Gyroscope integration (mobile)
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   gyroscope={true}
   tiltMax={15}
@@ -182,7 +182,7 @@ import { ReactiveImage } from "reactive-image";
 ### Event Callbacks
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   onTiltStart={({ tiltX, tiltY }) =>
     console.log("Tilt started", { tiltX, tiltY })
@@ -200,7 +200,7 @@ import { ReactiveImage } from "reactive-image";
 ### Advanced Styling
 
 ```tsx
-<ReactiveImage
+<DrapeImage
   variant="tiltOnHover"
   className="my-tilt-container"
   imgClassName="rounded-lg"
