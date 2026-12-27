@@ -30,6 +30,7 @@ var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: tru
 // src/index.ts
 var index_exports = {};
 __export(index_exports, {
+  DrapeImage: () => ReactiveImage,
   ReactiveImage: () => ReactiveImage
 });
 module.exports = __toCommonJS(index_exports);
@@ -4035,6 +4036,7 @@ function ReactiveImage(props) {
 }
 // Annotate the CommonJS export names for ESM import in node:
 0 && (module.exports = {
+  DrapeImage,
   ReactiveImage
 });
 //# sourceMappingURL=index.cjs.map

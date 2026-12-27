@@ -1,2 +1,3 @@
 export * from "./types";
-export { ReactiveImage } from "./ReactiveImage";
+export type { ReactiveImageProps as DrapeImageProps } from "./types";
+export { ReactiveImage as DrapeImage, ReactiveImage } from "./ReactiveImage";

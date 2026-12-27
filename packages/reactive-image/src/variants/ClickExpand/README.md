@@ -52,11 +52,11 @@ Advanced click-to-expand modal functionality with multiple animation types, back
 ## Basic Usage
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 function Gallery() {
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="clickExpand"
       src="/image.jpg"
       alt="Gallery image"
@@ -71,14 +71,14 @@ function Gallery() {
 ## Advanced Configuration
 
 ```tsx
-import { ReactiveImage } from "reactive-image";
+import { DrapeImage } from "drape-image";
 
 function AdvancedGallery() {
   const handleOpen = () => console.log("Modal opened");
   const handleClose = () => console.log("Modal closed");
 
   return (
-    <ReactiveImage
+    <DrapeImage
       variant="clickExpand"
       src="/high-res-image.jpg"
       alt="High resolution artwork"
@@ -115,7 +115,7 @@ function AdvancedGallery() {
 ## Custom Hooks Usage
 
 ```tsx
-import { useClickExpand } from "reactive-image/ClickExpand";
+import { useClickExpand } from "./index";
 
 function CustomModalComponent() {
   const { state, handlers, modalProps } = useClickExpand({
@@ -146,21 +146,21 @@ function CustomModalComponent() {
 
 ```tsx
 // Spring bounce effect
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="springPop"
   animationDuration={300}
 />
 
 // Smooth slide up
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="slideUp"
   animationDuration={250}
 />
 
 // 3D flip entrance
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   modalAnimation="flipIn"
   animationDuration={400}
@@ -171,7 +171,7 @@ function CustomModalComponent() {
 
 ```tsx
 // Glassmorphism effect
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="glass"
   customBackdrop={{
@@ -181,7 +181,7 @@ function CustomModalComponent() {
 />
 
 // Custom colored overlay
-<ReactiveImage
+<DrapeImage
   variant="clickExpand"
   backdrop="dim"
   customBackdrop={{
@@ -227,7 +227,7 @@ import type {
   ModalAnimationType,
   BackdropType,
   ModalSize,
-} from "reactive-image/ClickExpand";
+} from "./index";
 
 const config: ClickExpandProps = {
   modalAnimation: "springPop",

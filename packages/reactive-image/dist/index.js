@@ -4003,6 +4003,7 @@ function ReactiveImage(props) {
   ) });
 }
 export {
+  ReactiveImage as DrapeImage,
   ReactiveImage
 };
 //# sourceMappingURL=index.js.map

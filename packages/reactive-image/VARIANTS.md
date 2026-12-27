@@ -1,7 +1,7 @@
-﻿# Reactive Image Variant Notes
+﻿# Drape Image Variant Notes
 
 ## Architecture Overview
-- `packages/reactive-image/src/index.ts` re-exports the union types and the `ReactiveImage` orchestrator. `ReactiveImage.tsx` checks `props.variant` and renders the matching component or falls back to a plain `<img>`.
+- `packages/reactive-image/src/index.ts` re-exports the union types and the `DrapeImage` orchestrator. `ReactiveImage.tsx` checks `props.variant` and renders the matching component or falls back to a plain `<img>`.
 - `BaseProps` in `src/types.ts` keeps the shared `<img>` API scoped, while `VariantProps` is a discriminated union that layers variant specific props on top.
 - Every variant folder follows the same layout: `Component.tsx`, `hooks.ts`, `animations.ts`, `types.ts` (plus a README). Animation presets live in plain JS objects that feed CSS custom properties (`--duration`, `--origin`, etc.).
 - Custom hooks isolate hover/zoom/tilt state, timeouts, raf usage, touch options, and callback lifecycles so the visual components stay declarative.
