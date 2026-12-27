@@ -26,12 +26,12 @@ export function SimpleMDXContent({
 
       <h2>Installation</h2>
       <pre className="bg-gray-900 text-white p-4 rounded-lg">
-        <code>{`npm install drape-image`}</code>
+        <code>{`npm install @drapeui/image`}</code>
       </pre>
 
       <h2>Basic Usage</h2>
       <pre className="bg-gray-900 text-white p-4 rounded-lg">
-        <code>{`import { DrapeImage } from "drape-image";
+        <code>{`import { DrapeImage } from "@drapeui/image";
 
 function App() {
   return (

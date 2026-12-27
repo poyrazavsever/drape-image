@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "velite dev & cross-env NEXT_DISABLE_TURBOPACK=1 next dev",
-    "dev:full": "concurrently \"npm run -w drape-image dev\" \"npm run dev\"",
+    "dev:full": "concurrently \"npm run -w @drapeui/image dev\" \"npm run dev\"",
     "build": "velite build && next build",
-    "build:package": "npm run -w drape-image build",
+    "build:package": "npm run -w @drapeui/image build",
     "start": "next start",
     "lint": "eslint"
   },

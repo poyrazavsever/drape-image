@@ -58,7 +58,7 @@ export default async function Docs({
   return (
     <Overview
       tr={tr}
-      pkg="drape-image"
+      pkg="@drapeui/image"
       title={tr ? "Drape Image belgeleri" : "Drape Image docs"}
       description={
         tr

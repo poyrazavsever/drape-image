@@ -183,7 +183,7 @@ export function InteractivePlayground({
         break;
     }
 
-    return `import { DrapeImage } from "drape-image";
+    return `import { DrapeImage } from "@drapeui/image";
 
 <DrapeImage variant="${componentName[0].toLowerCase() + componentName.slice(1)}"${props}
 />`;
