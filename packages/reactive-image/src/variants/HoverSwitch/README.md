@@ -17,7 +17,7 @@ Advanced hover switch component with multiple animations and performance optimiz
 ### Basic Usage
 
 ```tsx
-import { DrapeImage } from "drape-image";
+import { DrapeImage } from "@drapeui/image";
 
 <DrapeImage
   variant="hoverSwitch"

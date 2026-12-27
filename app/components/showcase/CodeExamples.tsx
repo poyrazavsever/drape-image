@@ -16,7 +16,7 @@ const codeExamples = [
     description: "Simple implementation with default settings",
     code: `"use client";
 
-import { DrapeImage } from 'drape-image';
+import { DrapeImage } from '@drapeui/image';
 
 function MyComponent() {
   return (
@@ -34,7 +34,7 @@ function MyComponent() {
     description: "Customized with animations and timing",
     code: `"use client";
 
-import { DrapeImage } from 'drape-image';
+import { DrapeImage } from '@drapeui/image';
 
 function MyComponent() {
   return (
@@ -62,7 +62,7 @@ function MyComponent() {
     description: "Click expand with blur backdrop and caption",
     code: `"use client";
 
-import { DrapeImage } from 'drape-image';
+import { DrapeImage } from '@drapeui/image';
 
 function MyComponent() {
   return (
@@ -82,7 +82,7 @@ function MyComponent() {
     description: "Hover to switch between two images",
     code: `"use client";
 
-import { DrapeImage } from 'drape-image';
+import { DrapeImage } from '@drapeui/image';
 
 function MyComponent() {
   return (
@@ -106,7 +106,7 @@ function MyComponent() {
     description: "Reveal a secondary crop with a cursor-following spotlight",
     code: `"use client";
 
-import { DrapeImage } from 'drape-image';
+import { DrapeImage } from '@drapeui/image';
 
 function MyComponent() {
   return (
@@ -280,14 +280,14 @@ export function CodeExamples({ locale, dict }: CodeExamplesProps) {
               <div className="space-y-4">
                 <div className="bg-neutral-900 rounded-lg p-3 sm:p-4">
                   <code className="text-green-400 text-xs sm:text-sm">
-                    <Syntax code="npm install drape-image" dark />
+                    <Syntax code="npm install @drapeui/image" dark />
                   </code>
                 </div>
                 <div className="text-xs sm:text-sm text-neutral-600">
                   <p>Or using yarn:</p>
                   <div className="bg-neutral-900 rounded-lg p-3 sm:p-4 mt-2">
                     <code className="text-green-400 text-xs sm:text-sm">
-                      <Syntax code="yarn add drape-image" dark />
+                      <Syntax code="yarn add @drapeui/image" dark />
                     </code>
                   </div>
                 </div>

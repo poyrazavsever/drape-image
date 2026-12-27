@@ -84,7 +84,7 @@ export function ImageExample({
     style: { width: "100%", aspectRatio: "16 / 9" },
   };
   const code =
-    'import { DrapeImage } from "drape-image";\n\n// Replace the /img/ paths with your own images.\n<DrapeImage\n' +
+    'import { DrapeImage } from "@drapeui/image";\n\n// Replace the /img/ paths with your own images.\n<DrapeImage\n' +
     Object.entries(props)
       .map(
         ([key, value]) =>

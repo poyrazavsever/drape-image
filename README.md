@@ -16,7 +16,7 @@ Interactive React images with ten variants for hover, zoom, tilt, lightboxes, sc
 Install alongside React and React DOM 18 or later.
 
 ```sh
-npm install drape-image
+npm install @drapeui/image
 ```
 
 ## Quick start
@@ -26,7 +26,7 @@ Give the image a meaningful alt description. This example magnifies the area und
 ```tsx
 "use client";
 
-import { DrapeImage } from "drape-image";
+import { DrapeImage } from "@drapeui/image";
 
 export function ProductDetail() {
   return (
@@ -61,7 +61,7 @@ export function ProductDetail() {
 ```tsx
 "use client";
 
-import { DrapeImage, type DrapeImageProps } from "drape-image";
+import { DrapeImage, type DrapeImageProps } from "@drapeui/image";
 
 const jacket = {
   variant: "hoverSwitch",
@@ -84,7 +84,7 @@ Use `className` for the container and `imgClassName` for the image. Reserve spac
 
 ## Moving from Reactive Image
 
-Change the package path to `drape-image`. The new names are `DrapeImage` and `DrapeImageProps`. The original `ReactiveImage` and `ReactiveImageProps` exports remain available for existing code.
+Change the package path to `@drapeui/image`. The new names are `DrapeImage` and `DrapeImageProps`. The original `ReactiveImage` and `ReactiveImageProps` exports remain available for existing code.
 
 ## Build locally
 
@@ -93,8 +93,8 @@ git clone https://github.com/poyrazavsever/drape-image.git
 cd drape-image
 npm ci
 npm run build:package
-npm run tsc:check -w drape-image
-npm pack --ignore-scripts --workspace drape-image
+npm run tsc:check -w @drapeui/image
+npm pack --ignore-scripts --workspace @drapeui/image
 ```
 
 Install the generated `.tgz` in a test project with `npm install /path/to/package.tgz`.

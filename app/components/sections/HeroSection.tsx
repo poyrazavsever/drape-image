@@ -20,7 +20,7 @@ export function HeroSection({
     ? "Dağ gölüne yansıyan ağaçlar"
     : "Pine trees reflected in a mountain lake";
   const [code, setCode] = useState(false);
-  const snippet = `import { DrapeImage } from "drape-image";
+  const snippet = `import { DrapeImage } from "@drapeui/image";
 
 <DrapeImage
   variant="${["zoomOnHover", "tiltOnHover", "clickExpand"][mode]}"

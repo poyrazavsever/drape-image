@@ -18,7 +18,7 @@ Advanced zoom-on-hover component with multiple animation types and extensive cus
 ### Basic Usage
 
 ```tsx
-import { DrapeImage } from "drape-image";
+import { DrapeImage } from "@drapeui/image";
 
 <DrapeImage
   variant="zoomOnHover"

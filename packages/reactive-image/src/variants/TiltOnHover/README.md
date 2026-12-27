@@ -19,7 +19,7 @@ Advanced 3D tilt effect component with multiple animation types and interactive 
 ### Basic Usage
 
 ```tsx
-import { DrapeImage } from "drape-image";
+import { DrapeImage } from "@drapeui/image";
 
 <DrapeImage
   variant="tiltOnHover"

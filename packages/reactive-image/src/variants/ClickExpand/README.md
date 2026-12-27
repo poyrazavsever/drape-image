@@ -52,7 +52,7 @@ Advanced click-to-expand modal functionality with multiple animation types, back
 ## Basic Usage
 
 ```tsx
-import { DrapeImage } from "drape-image";
+import { DrapeImage } from "@drapeui/image";
 
 function Gallery() {
   return (
@@ -71,7 +71,7 @@ function Gallery() {
 ## Advanced Configuration
 
 ```tsx
-import { DrapeImage } from "drape-image";
+import { DrapeImage } from "@drapeui/image";
 
 function AdvancedGallery() {
   const handleOpen = () => console.log("Modal opened");
